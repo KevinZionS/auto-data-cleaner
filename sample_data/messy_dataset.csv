@@ -1,0 +1,6 @@
+id,name,age,salary,city
+1,Alice,29,70000,New York
+2,Bob,,52000,Los Angeles
+3,Charlie,45,120000,San Francisco
+4,David,23,not_available,Chicago
+5,Eve,37,88000,

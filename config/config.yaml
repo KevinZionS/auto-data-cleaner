@@ -1,0 +1,5 @@
+knn_neighbors: 5
+cat_strategy: most_frequent
+contamination: 0.05
+outlier_strategy: remove
+scaling_strategy: auto
